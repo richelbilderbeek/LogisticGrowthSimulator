@@ -8,5 +8,4 @@ Logistic Growth Simulator is one of [Richèl Bilderbeek's tools](https://richelb
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/LogisticGrowthSimulator)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
